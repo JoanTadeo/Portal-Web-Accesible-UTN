@@ -1,0 +1,1169 @@
+# Copyright (C) 2019 MetaSlider Lightbox
+# This file is distributed under the same license as the MetaSlider Lightbox package.
+msgid ""
+msgstr ""
+"Project-Id-Version: MetaSlider Lightbox\n"
+"Report-Msgid-Bugs-To: https://www.metaslider.com/contact/\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: Team Updraft\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Generator: Poedit 3.7\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: class-ml-slider-lightbox.php:915
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:915
+msgid ""
+"MetaSlider Lightbox requires MetaSlider and at least one other supported "
+"lightbox plugin to be installed and activated."
+msgstr ""
+"Pour utiliser MetaSlider Lightbox est obligatoire l’installation et "
+"l’activation de MetaSlider et d’au moins une autre extension de visionneuse "
+"compatible."
+
+#: class-ml-slider-lightbox.php:919
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:919
+msgid "More info"
+msgstr "Plus d’informations"
+
+#: class-ml-slider-lightbox.php:930
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:930
+msgid ""
+"There is more than one lightbox plugin activated. This may cause conflicts "
+"with MetaSlider Lightbox"
+msgstr ""
+"Plusieurs extensions de visionneuse sont activées. Cela peut provoquer des "
+"conflits avec MetaSlider Lightbox.Plusieurs extensions de visionneuse sont "
+"activées. Cela peut provoquer des conflits avec MetaSlider Lightbox."
+
+#: class-ml-slider-lightbox.php:990
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:990
+msgid "Edit settings"
+msgstr "Modifier les réglages"
+
+#: class-ml-slider-lightbox.php:997
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:997
+msgid "Open in lightbox?"
+msgstr "Ouvrir dans la visionneuse ?"
+
+#: class-ml-slider-lightbox.php:1002
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1002
+#, php-format
+msgctxt "Name of a plugin"
+msgid "All slides will open in a lightbox, using %s"
+msgstr ""
+"Toutes les diapositives s’ouvriront dans une visionneuse, en utilisant %s."
+
+#: class-ml-slider-lightbox.php:1310 class-ml-slider-lightbox.php:2842
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1310
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2842
+msgid "Open in Lightbox"
+msgstr "Ouvrir dans la visionneuse"
+
+#: class-ml-slider-lightbox.php:1724
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1724
+msgid "MetaSlider Lightbox requires MetaSlider to be installed and activated."
+msgstr ""
+"Pour utiliser MetaSlider Lightbox est obligatoire l’installation et "
+"l’activation de MetaSlider."
+
+#: class-ml-slider-lightbox.php:1728
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1728
+msgid "Install MetaSlider"
+msgstr "Installer MetaSlider"
+
+#: class-ml-slider-lightbox.php:1828 class-ml-slider-lightbox.php:1915
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1828
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1915
+msgid "MetaSlider Lightbox Pro"
+msgstr "MetaSlider Lightbox Pro"
+
+#: class-ml-slider-lightbox.php:1830 class-ml-slider-lightbox.php:1916
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1830
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1916
+msgid "MetaSlider Lightbox"
+msgstr "MetaSlider Lightbox"
+
+#: class-ml-slider-lightbox.php:1911
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1911
+msgid "Lightbox Pro"
+msgstr "Lightbox Pro"
+
+#: class-ml-slider-lightbox.php:1912
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1912
+msgid "Lightbox"
+msgstr "Visionneuse"
+
+#: class-ml-slider-lightbox.php:1931
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1931
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Vous n’avez pas les droits suffisants pour accéder à cette page."
+
+#: class-ml-slider-lightbox.php:1937
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1937
+msgid "Automatic"
+msgstr "Automatique"
+
+#: class-ml-slider-lightbox.php:1938
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1938
+msgid "Manual"
+msgstr "Manuel"
+
+#: class-ml-slider-lightbox.php:1939
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1939
+msgid "Appearance"
+msgstr "Apparence"
+
+#: class-ml-slider-lightbox.php:1940
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1940
+msgid "Behavior"
+msgstr "Comportement"
+
+#: class-ml-slider-lightbox.php:1960
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1960
+msgid "Settings saved successfully!"
+msgstr "Les réglages ont bien été enregistrés !"
+
+#: class-ml-slider-lightbox.php:1970
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1970
+msgid "Where to Enable Automatically"
+msgstr "Où activer automatiquement"
+
+#: class-ml-slider-lightbox.php:1977 class-ml-slider-lightbox.php:2240
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1977
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2240
+msgid "Content Filtering"
+msgstr "Filtrage du contenu"
+
+#: class-ml-slider-lightbox.php:1990
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1990
+msgid "Background & Overlay"
+msgstr "Arrière-plan et superposition"
+
+#: class-ml-slider-lightbox.php:1996
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:1996
+msgid "Navigation Icons"
+msgstr "Icônes de navigation"
+
+#: class-ml-slider-lightbox.php:2002
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2002
+msgid "Buttons"
+msgstr "Boutons"
+
+#: class-ml-slider-lightbox.php:2015
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2015
+msgid "Navigation & Controls"
+msgstr "Navigation et côntroles"
+
+#: class-ml-slider-lightbox.php:2024
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2024
+msgid ""
+"<strong>Third-Party Plugin Detected:</strong> A third-party lightbox plugin "
+"is active. These settings may not apply to MetaSlider but will still work "
+"for WordPress content lightboxes."
+msgstr ""
+"<strong>Extension tierce détectée :</strong> Une extension tierce de "
+"visionneuse est active. Ces réglages peuvent ne pas s’appliquer à "
+"MetaSlider, mais fonctionneront tout de même pour les visionneuses de "
+"contenu WordPress."
+
+#: class-ml-slider-lightbox.php:2031
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2031
+msgid "Enhanced Zoom & Controls"
+msgstr "Zoom et côntroles améliorés"
+
+#: class-ml-slider-lightbox.php:2039
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2039
+msgid "Media & Video Enhancements"
+msgstr "Améliorations des médias et des vidéos"
+
+#: class-ml-slider-lightbox.php:2047
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2047
+msgid "Social & Navigation"
+msgstr "Social et navigation"
+
+#: class-ml-slider-lightbox.php:2055
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2055
+msgid "Advanced Features"
+msgstr "Fonctionnalités avancées"
+
+#: class-ml-slider-lightbox.php:2068
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2068
+msgid "Manual Lightbox Options"
+msgstr "Options manuelles de la visionneuse"
+
+#: class-ml-slider-lightbox.php:2100
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2100
+msgid "Upgrade to MetaSlider Lightbox Pro"
+msgstr "Passer à MetaSlider Lightbox Pro"
+
+#: class-ml-slider-lightbox.php:2101
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2101
+msgid ""
+"Unlock advanced lightbox features and take your galleries to the next level!"
+msgstr ""
+"Débloquez les fonctionnalités avancées de la visionneuse et faites passer "
+"vos galeries au niveau supérieur !"
+
+#: class-ml-slider-lightbox.php:2105
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2105
+msgid "Pro Features Include:"
+msgstr "Les fonctionnalités Pro incluent :"
+
+#: class-ml-slider-lightbox.php:2109
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2109
+msgid "Thumbnails"
+msgstr "Miniatures"
+
+#: class-ml-slider-lightbox.php:2110
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2110
+msgid "Navigate through images with thumbnail navigation"
+msgstr "Naviguer parmi les images à l’aide des miniatures"
+
+#: class-ml-slider-lightbox.php:2114
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2114
+msgid "Zoom Images"
+msgstr "Agrandir les images"
+
+#: class-ml-slider-lightbox.php:2115
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2115
+msgid "Allow users to zoom into image details"
+msgstr ""
+"Permettre aux utilisateurs/utilisatrices d’agrandir les détails de l’image"
+
+#: class-ml-slider-lightbox.php:2119
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2119
+msgid "Pinch to Zoom"
+msgstr "Pincer pour agrandir"
+
+#: class-ml-slider-lightbox.php:2120
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2120
+msgid "Touch-friendly zoom controls for mobile devices"
+msgstr "Contrôles de zoom tactiles pour appareils mobiles"
+
+#: class-ml-slider-lightbox.php:2124
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2124
+msgid "Custom URL for Each Gallery"
+msgstr "URL personnalisée pour chaque galerie"
+
+#: class-ml-slider-lightbox.php:2125
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2125
+msgid "Share specific gallery images with custom URLs"
+msgstr ""
+"Partager des images spécifiques de la galerie avec des URL personnalisées"
+
+#: class-ml-slider-lightbox.php:2129
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2129
+msgid "Social Media Sharing"
+msgstr "Partager sur les réseaux sociaux"
+
+#: class-ml-slider-lightbox.php:2130
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2130
+msgid "Enable sharing to Facebook, Twitter, and more"
+msgstr "Activer le partage sur Facebook, Twitter et plus encore"
+
+#: class-ml-slider-lightbox.php:2134
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2134
+msgid "Slideshow"
+msgstr "Diaporama"
+
+#: class-ml-slider-lightbox.php:2135
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2135
+msgid "Auto-advance through images with slideshow mode"
+msgstr "Avance des images en mode diaporama"
+
+#: class-ml-slider-lightbox.php:2139
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2139
+msgid "Pagers"
+msgstr "Paginations"
+
+#: class-ml-slider-lightbox.php:2140
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2140
+msgid "Visual page indicators for easy navigation"
+msgstr "Indicateurs visuels de page pour une navigation facile"
+
+#: class-ml-slider-lightbox.php:2144
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2144
+msgid "Rotate"
+msgstr "Rotation"
+
+#: class-ml-slider-lightbox.php:2145
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2145
+msgid "Rotate images within the lightbox"
+msgstr "Rotation des images dans la visonneuse"
+
+#: class-ml-slider-lightbox.php:2149
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2149
+msgid "Flip"
+msgstr "Retourner"
+
+#: class-ml-slider-lightbox.php:2150
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2150
+msgid "Flip images horizontally or vertically"
+msgstr "Retourner images horizontalement ou verticalement"
+
+#: class-ml-slider-lightbox.php:2154
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2154
+msgid "Fullscreen"
+msgstr "Plein écran"
+
+#: class-ml-slider-lightbox.php:2155
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2155
+msgid "Immersive fullscreen viewing experience"
+msgstr "Expérience visuelle immersive en plein écran"
+
+#: class-ml-slider-lightbox.php:2159
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2159
+msgid "And Much More"
+msgstr "Et bien plus encore"
+
+#: class-ml-slider-lightbox.php:2160
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2160
+msgid "Advanced animations, video support, and more!"
+msgstr "Animations avancées, prise en charge des vidéos, et bien plus encore !"
+
+#: class-ml-slider-lightbox.php:2166
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2166
+msgid "Ready to Upgrade?"
+msgstr "Prêt pour la mise à niveau ?"
+
+#: class-ml-slider-lightbox.php:2167
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2167
+msgid "Join thousands of satisfied customers who have upgraded to Pro!"
+msgstr ""
+"Rejoignez les milliers de clients satisfaits qui sont passés à la version "
+"Pro !"
+
+#: class-ml-slider-lightbox.php:2169
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2169
+msgid "Upgrade to Pro Now"
+msgstr "Mettre à niveau vers Pro maintenant"
+
+#: class-ml-slider-lightbox.php:2172
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2172
+msgid "30-day money-back guarantee • Lifetime updates • Priority support"
+msgstr ""
+"Garantie de remboursement de 30 jours • Mises à jour à vie • Support "
+"prioritaire"
+
+#: class-ml-slider-lightbox.php:2247
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2247
+msgid "Processing Mode"
+msgstr "Mode de traitement"
+
+#: class-ml-slider-lightbox.php:2255
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2255
+msgid "Include specific post types"
+msgstr "Inclure types de publication spécifiques"
+
+#: class-ml-slider-lightbox.php:2263
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2263
+msgid "Include specific Pages"
+msgstr "Inclure pages spécifiques"
+
+#: class-ml-slider-lightbox.php:2271
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2271
+msgid "Include specific Posts"
+msgstr "Inclure publications spécifiques"
+
+#: class-ml-slider-lightbox.php:2279
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2279
+msgid "Exclude by CSS selector"
+msgstr "Exclure par sélecteur CSS"
+
+#: class-ml-slider-lightbox.php:2290
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2290
+msgid "Background Color"
+msgstr "Couleur d’arrière-plan"
+
+#: class-ml-slider-lightbox.php:2298
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2298
+msgid "Background Opacity"
+msgstr "Opacité d’arrière-plan"
+
+#: class-ml-slider-lightbox.php:2306
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2306
+msgid "Icon Color"
+msgstr "Couleur de l’icône"
+
+#: class-ml-slider-lightbox.php:2314
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2314
+msgid "Icon Hover Color"
+msgstr "Couleur de l’icône au survol"
+
+#: class-ml-slider-lightbox.php:2322
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2322
+msgid "Button Color"
+msgstr "Couleur du bouton"
+
+#: class-ml-slider-lightbox.php:2330
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2330
+msgid "Button Hover Color"
+msgstr "Couleur du bouton au survol"
+
+#: class-ml-slider-lightbox.php:2338
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2338
+msgid "Button Text Color"
+msgstr "Couleur du texte du bouton"
+
+#: class-ml-slider-lightbox.php:2346
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2346
+msgid "Button Hover Text Color"
+msgstr "Couleur du texte du bouton au survol"
+
+#: class-ml-slider-lightbox.php:2354
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2354
+msgid "Lightbox Button Text"
+msgstr "Texte du bouton de visionneuse"
+
+#: class-ml-slider-lightbox.php:2362
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2362
+msgid "Lightbox Button Position"
+msgstr "Position du bouton de visionneuse"
+
+#: class-ml-slider-lightbox.php:2370
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2370
+msgid "Close Button Position"
+msgstr "Position du bouton de fermeture"
+
+#: class-ml-slider-lightbox.php:2623
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2623
+msgid "Configure general lightbox settings that apply site-wide."
+msgstr ""
+"Configurer les réglages généraux de la visionneuse qui s’appliquent à "
+"l’ensemble du site."
+
+#: class-ml-slider-lightbox.php:2628
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2628
+msgid "Configure settings specific to MetaSlider lightbox functionality."
+msgstr ""
+"Configurer les réglages spécifiques à la fonctionnalité de la visionneuse de "
+"MetaSlider."
+
+#: class-ml-slider-lightbox.php:2633
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2633
+msgid "Select where the lightbox will be enabled automatically."
+msgstr "Sélectionner où la visionneuse sera activée automatiquement."
+
+#: class-ml-slider-lightbox.php:2639
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2639
+msgid ""
+"Choose how to filter content for lightbox processing and specify which "
+"pages, posts, or selectors to include or exclude."
+msgstr ""
+"Choisir comment filtrer le contenu pour le traitement en visionneuse et "
+"spécifier les pages, les publications ou les sélecteurs à inclure ou à "
+"exclure."
+
+#: class-ml-slider-lightbox.php:2659
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2659
+msgid "Inclusion Mode"
+msgstr "Mode d’inclusion"
+
+#: class-ml-slider-lightbox.php:2668
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2668
+msgid "Exclusion Mode"
+msgstr "Mode d’exclusion"
+
+#: class-ml-slider-lightbox.php:2675
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2675
+msgid "Process all content EXCEPT the items specified below"
+msgstr "Traiter tout le contenu sauf les éléments spécifiés ci-dessous"
+
+#: class-ml-slider-lightbox.php:2679
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2679
+msgid "ONLY process the items specified below"
+msgstr "Traiter uniquement les éléments spécifiés ci-dessous"
+
+#: class-ml-slider-lightbox.php:2696
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2696
+msgid "Images in post content"
+msgstr "Images dans le contenu de publication"
+
+#: class-ml-slider-lightbox.php:2697
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2697
+msgid ""
+"When enabled, individual images without links and \"Enlarge to Click\" set "
+"in posts and pages will automatically open in the lightbox."
+msgstr ""
+"Lorsqu’il est activé, les images individuelles sans lien et avec l’option "
+"« Agrandir en cliquant » activée dans les publications et les pages "
+"s’ouvriront automatiquement dans la visionneuse."
+
+#: class-ml-slider-lightbox.php:2713
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2713
+msgid "Images and videos in widgets and sidebars"
+msgstr "Images et vidéos dans les widgets et les colonnes latérales"
+
+#: class-ml-slider-lightbox.php:2714
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2714
+msgid ""
+"When enabled, images and videos in widget areas will automatically open in "
+"the lightbox."
+msgstr ""
+"Lorsqu’il est activé, les images et vidéos dans les zones de widgets "
+"s’ouvriront automatiquement dans la visionneuse."
+
+#: class-ml-slider-lightbox.php:2730
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2730
+msgid "Gallery shortcodes and blocks"
+msgstr "Codes courts et blocs de galerie"
+
+#: class-ml-slider-lightbox.php:2731
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2731
+msgid ""
+"When enabled, images in WordPress [gallery] shortcodes and Gutenberg Gallery "
+"blocks will automatically open in the lightbox."
+msgstr ""
+"Lorsqu’il est activé, les images dans les codes courts WordPress [gallery] "
+"et les blocs Gutenberg Gallery s’ouvriront automatiquement dans la "
+"visionneuse."
+
+#: class-ml-slider-lightbox.php:2747
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2747
+msgid "Featured images"
+msgstr "Images mises en avant"
+
+#: class-ml-slider-lightbox.php:2748
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2748
+msgid ""
+"When enabled, featured images (post thumbnails) will automatically open in "
+"the lightbox when clicked."
+msgstr ""
+"Lorsqu’il est activé, les images mises en avant (miniatures des "
+"publications) s’ouvriront automatiquement dans la visionneuse lorsque on "
+"clique dessus."
+
+#: class-ml-slider-lightbox.php:2764
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2764
+msgid "Videos in post content"
+msgstr "Vidéos dans le contenu de la publication"
+
+#: class-ml-slider-lightbox.php:2765
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2765
+msgid ""
+"When enabled, standalone video blocks (HTML5 videos, YouTube embeds, Vimeo "
+"embeds) in post/page content will automatically open in the lightbox."
+msgstr ""
+"Lorsqu’il est activé, les blocs vidéo autonomes (vidéos HTML5, vidéos "
+"YouTube embarquées, vidéos Vimeo embarquées) dans le contenu des "
+"publications/pages s’ouvriront automatiquement dans la visionneuse."
+
+#: class-ml-slider-lightbox.php:2780
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2780
+msgid ""
+"Background color for the lightbox overlay. Dark colors work best for image "
+"viewing."
+msgstr ""
+"Couleur d’arrière-plan pour la superposition de la visionneuse. Les couleurs "
+"sombres sont les plus adaptées à la visualisation d’images."
+
+#: class-ml-slider-lightbox.php:2793
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2793
+msgid ""
+"Background color for \"Open in Lightbox\" buttons that appear on slides, "
+"images and videos."
+msgstr ""
+"Couleur d’arrière-plan pour les boutons « Ouvrir dans la visionneuse » qui "
+"apparaissent sur les diapositives, les images et les vidéos."
+
+#: class-ml-slider-lightbox.php:2806
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2806
+msgid ""
+"Text color for \"Open in Lightbox\" buttons that appear on slides, images "
+"and videos."
+msgstr ""
+"Couleur du texte pour les boutons « Ouvrir dans la visionneuse » qui "
+"apparaissent sur les les diaporamas, images et les vidéos."
+
+#: class-ml-slider-lightbox.php:2819
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2819
+msgid "Background color when hovering over \"Open in Lightbox\" buttons."
+msgstr ""
+"Couleur d’arrière-plan au survol des boutons « Ouvrir dans la visionneuse »."
+
+#: class-ml-slider-lightbox.php:2832
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2832
+msgid "Text color when hovering over \"Open in Lightbox\" buttons."
+msgstr "Couleur du texte au survol des boutons « Ouvrir dans la visionneuse »."
+
+#: class-ml-slider-lightbox.php:2845
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2845
+msgid ""
+"Custom text for lightbox buttons. This text will appear on all \"Open in "
+"Lightbox\" buttons throughout the site."
+msgstr ""
+"Texte personnalisé pour les boutons de visionneuse. Ce texte apparaîtra sur "
+"tous les boutons « Ouvrir dans la visionneuse » du site."
+
+#: class-ml-slider-lightbox.php:2858 class-ml-slider-lightbox.php:2884
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2858
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2884
+msgid "Top Right (Default)"
+msgstr "En haut à droite (par défaut)"
+
+#: class-ml-slider-lightbox.php:2859 class-ml-slider-lightbox.php:2885
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2859
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2885
+msgid "Top Left"
+msgstr "En haut à gauche"
+
+#: class-ml-slider-lightbox.php:2860 class-ml-slider-lightbox.php:2886
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2860
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2886
+msgid "Bottom Right"
+msgstr "En bas à droite"
+
+#: class-ml-slider-lightbox.php:2861 class-ml-slider-lightbox.php:2887
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2861
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2887
+msgid "Bottom Left"
+msgstr "En bas à gauche"
+
+#: class-ml-slider-lightbox.php:2871
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2871
+msgid "Choose where to position the close button (X) in the lightbox overlay."
+msgstr ""
+"Choisir la position du bouton de fermeture (X) dans la superposition de la "
+"visionneuse."
+
+#: class-ml-slider-lightbox.php:2897
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2897
+msgid ""
+"Choose where to position \"Open in Lightbox\" buttons within images, videos, "
+"and slides."
+msgstr ""
+"Choisir la position des boutons « Ouvrir dans la visionneuse » dans les "
+"images, les vidéos et les diaporamas."
+
+#: class-ml-slider-lightbox.php:2910
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2910
+msgid "Color for close button, navigation arrows, and other lightbox icons."
+msgstr ""
+"Couleur pour le bouton de fermeture, les flèches de navigation et autres "
+"icônes de la visionneuse."
+
+#: class-ml-slider-lightbox.php:2923
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2923
+msgid ""
+"Icon color when hovering over navigation elements. Creates visual feedback "
+"for users."
+msgstr ""
+"Couleur de l’icône au survol des éléments de navigation. Crée un retour "
+"visuel pour les utilisateurs/utilisatrices."
+
+#: class-ml-slider-lightbox.php:2937
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2937
+msgid ""
+"Set the opacity of the lightbox background (0 = transparent, 1 = opaque)."
+msgstr ""
+"Sélectionner la opacité de l’arrière-plan de la visionneuse (0 = "
+"transparent, 1 = opaque)."
+
+#: class-ml-slider-lightbox.php:2948
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2948
+msgid "Show navigation arrows in lightbox"
+msgstr "Afficher les flèches de navigation dans la visionneuse"
+
+#: class-ml-slider-lightbox.php:2949
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2949
+msgid ""
+"Display left/right arrows for navigating between slides and gallery images. "
+"Also enables keyboard navigation (← → keys, ESC to close)."
+msgstr ""
+"Afficher les flèches gauche/droite pour naviguer entre les diapositives et "
+"les images de la galerie. Activer également la navigation au clavier "
+"(touches ← →, ESC pour fermer)."
+
+#: class-ml-slider-lightbox.php:2958
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2958
+msgid "Customize the lightbox background and overlay appearance."
+msgstr ""
+"Personnaliser l’apparence de l’arrière-plan et de la superposition de la "
+"visionneuse."
+
+#: class-ml-slider-lightbox.php:2963
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2963
+msgid ""
+"Customize navigation icons (close, previous, next arrows) that appear in all "
+"lightboxes."
+msgstr ""
+"Personnaliser les icônes de navigation (fermer, flèches précédente, "
+"suivante) qui apparaissent dans toutes les visionneuses."
+
+#: class-ml-slider-lightbox.php:2968
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2968
+msgid ""
+"Customize the \"Open in Lightbox\" buttons that appear on slides, images, "
+"and videos."
+msgstr ""
+"Personnaliser les boutons « Ouvrir dans la visionneuse » qui apparaissent "
+"sur les les diaporamas, images et les vidéos."
+
+#: class-ml-slider-lightbox.php:2973
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2973
+msgid "Configure navigation and control options that apply to all lightboxes."
+msgstr ""
+"Configurer les options de navigation et de contrôle qui s’appliquent à "
+"toutes les visionneuses."
+
+#: class-ml-slider-lightbox.php:2983
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2983
+msgid "Show thumbnails"
+msgstr "Afficher les miniatures"
+
+#: class-ml-slider-lightbox.php:2984
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2984
+msgid ""
+"Display thumbnail images at the bottom of the lightbox for easy navigation "
+"between slides and galleries."
+msgstr ""
+"Afficher des miniatures en bas de la visionneuse pour faciliter la "
+"navigation entre les diapositives et les galeries."
+
+#: class-ml-slider-lightbox.php:2996
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2996
+msgid "Show \"Open in Lightbox\" button"
+msgstr ""
+"Afficher le bouton « Ouvrir dans la visionneuse »Ouvrir dans la visionneuse ?"
+
+#: class-ml-slider-lightbox.php:2997
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:2997
+msgid ""
+"When enabled, shows a button to open lightbox. When disabled, clicking the "
+"slide/image/video directly opens the lightbox."
+msgstr ""
+"Lorsqu’il est activé, il affiche un bouton pour ouvrir la visionneuse. "
+"Lorsqu’il est désactivé, en cliquant directement sur la diapositive/l’image/"
+"la vidéo, la visionneuse s’ouvre."
+
+#: class-ml-slider-lightbox.php:3009
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3009
+msgid "Show captions"
+msgstr "Afficher les légendes"
+
+#: class-ml-slider-lightbox.php:3010
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3010
+msgid ""
+"When enabled, displays image captions and slide descriptions in the "
+"lightbox. When disabled, no captions are shown."
+msgstr ""
+"Lorsqu’il est activé, les légendes des images et les descriptions des "
+"diapositives s’affichent dans la visionneuse. Lorsqu’elle est désactivée, "
+"aucune légende n’est affichée."
+
+#: class-ml-slider-lightbox.php:3017
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3017
+msgid ""
+"Advanced lightbox features are available through MetaSlider Lightbox Pro."
+msgstr ""
+"Des caractéristiques avancées de visionneuse sont disponibles via MetaSlider "
+"Lightbox Pro."
+
+#: class-ml-slider-lightbox.php:3019
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3019
+msgid ""
+"Get a preview of the advanced features available in MetaSlider Lightbox Pro."
+msgstr ""
+"Obtenir un aperçu des fonctionnalités avancées disponibles dans MetaSlider "
+"Lightbox Pro."
+
+#: class-ml-slider-lightbox.php:3022
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3022
+msgid ""
+"These advanced LightGallery.js plugins are available in the Pro version with "
+"additional customization options."
+msgstr ""
+"Ces extensions avancées de LightGallery.js sont disponibles dans la version "
+"Pro avec des options de personnalisation supplémentaires."
+
+#: class-ml-slider-lightbox.php:3056
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3056
+msgid ""
+"Select pages where lightbox should be disabled. Shows up to 100 most recent "
+"pages. Type to search."
+msgstr ""
+"Sélectionner les pages pour lesquelles la visionneuse doit être désactivée. "
+"Affiche jusqu’à 100 pages les plus récentes. Saisir le texte à rechercher."
+
+#: class-ml-slider-lightbox.php:3056 class-ml-slider-lightbox.php:3057
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3056
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3057
+msgid ""
+"Select pages where lightbox should be enabled. Shows up to 100 most recent "
+"pages. Type to search."
+msgstr ""
+"Sélectionner les pages pour lesquelles la visionneuse doit être activée. "
+"Affiche jusqu’à 100 pages les plus récentes. Saisir le texte à rechercher."
+
+#: class-ml-slider-lightbox.php:3090
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3090
+msgid ""
+"Select posts where lightbox should be disabled. Shows up to 100 most recent "
+"posts. Type to search."
+msgstr ""
+"Sélectionner les publications pour lesquelles la visionneuse doit être "
+"désactivée. Affiche jusqu’à 100 des publications les plus récentes. Saisir "
+"le texte à rechercher.Sélectionner les publications pour lesquelles la "
+"visionneuse doit être activée. Affiche jusqu’à 100 des publications les plus "
+"récentes. Saisir le texte à rechercher."
+
+#: class-ml-slider-lightbox.php:3090 class-ml-slider-lightbox.php:3091
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3090
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3091
+msgid ""
+"Select posts where lightbox should be enabled. Shows up to 100 most recent "
+"posts. Type to search."
+msgstr ""
+"Sélectionner les publications pour lesquelles la visionneuse doit être "
+"activée. Affiche jusqu’à 100 des publications les plus récentes. Saisir le "
+"texte à rechercher."
+
+#: class-ml-slider-lightbox.php:3141
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3141
+#, php-format
+msgid "%s specific %s"
+msgstr "%s spécifique %s"
+
+#: class-ml-slider-lightbox.php:3156 class-ml-slider-lightbox.php:3157
+#: class-ml-slider-lightbox.php:3158
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3156
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3157
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3158
+#, php-format
+msgid "Shows up to 100 most recent %s. Type to search."
+msgstr ""
+"Affiche jusqu’à 100 %s les plus récentes. Saisir le texte à rechercher."
+
+#: class-ml-slider-lightbox.php:3211
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3211
+msgid "Select post types where lightbox should be disabled entirely."
+msgstr ""
+"Sélectionner les types de publication pour lesquels la visionneuse doit être "
+"entièrement désactivée."
+
+#: class-ml-slider-lightbox.php:3211 class-ml-slider-lightbox.php:3212
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3211
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3212
+msgid "Select post types where lightbox should be enabled entirely."
+msgstr ""
+"Sélectionner les types de publication pour lesquels la visionneuse doit être "
+"entièrement activée."
+
+#: class-ml-slider-lightbox.php:3228
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3228
+msgid ""
+"CSS selectors for elements to exclude from lightbox (one per line). Examples:"
+"<br>.no-lightbox<br>.custom-gallery img<br>#sidebar .widget-area"
+msgstr ""
+"Sélecteurs CSS pour les éléments à exclure de la visionneuse (un par ligne). "
+"Exemples : <br>.no-visionneuse<br>.custom-gallery img<br>#sidebar .widget-"
+"area"
+
+#: class-ml-slider-lightbox.php:3237 class-ml-slider-lightbox.php:3394
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3237
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3394
+msgid ""
+"Enhanced media handling and video playback features for professional "
+"galleries."
+msgstr ""
+"Fonctionnalités améliorées de gestion des médias et de lecture vidéo pour "
+"des galeries professionnelles."
+
+#: class-ml-slider-lightbox.php:3244
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3244
+msgid "Advanced features for professional lightbox implementations."
+msgstr ""
+"Fonctionnalités avancées pour des implémentations professionnelles de "
+"visionneuse."
+
+#: class-ml-slider-lightbox.php:3255
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3255
+msgid "Enable Zoom"
+msgstr "Activer le zoom"
+
+#: class-ml-slider-lightbox.php:3256
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3256
+msgid ""
+"Double-click to zoom, zoom controls, mouse wheel zoom, and zoom-to-fit "
+"options."
+msgstr ""
+"Double- cliquer pour agrandir, commandes de zoom, zoom à l’aide de la "
+"molette de la souris et options d’ajustement du zoom."
+
+#: class-ml-slider-lightbox.php:3266
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3266
+msgid "Enable Fullscreen"
+msgstr "Activer plein écran"
+
+#: class-ml-slider-lightbox.php:3267
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3267
+msgid ""
+"Native HTML5 fullscreen support with keyboard shortcuts (F key) for "
+"immersive viewing."
+msgstr ""
+"Prise en charge native du mode plein écran HTML5 avec raccourcis clavier "
+"(touche F) pour une expérience visuelle immersive."
+
+#: class-ml-slider-lightbox.php:3277
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3277
+msgid "Enable Rotate"
+msgstr "Activer la rotation"
+
+#: class-ml-slider-lightbox.php:3278
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3278
+msgid ""
+"Rotate images clockwise/anticlockwise, flip horizontal/vertical with toolbar "
+"controls."
+msgstr ""
+"Rotation des images dans le sens horaire/antihoraire, retournement "
+"horizontal/vertical à l’aide des contrôles de la barre d’outils."
+
+#: class-ml-slider-lightbox.php:3288
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3288
+msgid "Enable Video"
+msgstr "Activer la vidéo"
+
+#: class-ml-slider-lightbox.php:3289
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3289
+msgid ""
+"Enhanced video support for YouTube, Vimeo, HTML5 videos with autoplay and "
+"quality controls."
+msgstr ""
+"Prise en charge vidéo améliorée pour YouTube, Vimeo, les vidéos HTML5 avec "
+"lecture automatique et contrôles de qualité."
+
+#: class-ml-slider-lightbox.php:3299
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3299
+msgid "Enable Hash URLs"
+msgstr "Activer les URL de hashtag"
+
+#: class-ml-slider-lightbox.php:3300
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3300
+msgid ""
+"Unique URLs for each gallery image with browser back/forward navigation "
+"support."
+msgstr ""
+"URL uniques pour chaque image de la galerie avec prise en charge de la "
+"navigation avant/arrière du navigateur."
+
+#: class-ml-slider-lightbox.php:3310
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3310
+msgid "Enable Autoplay"
+msgstr "Activer la lecture automatique"
+
+#: class-ml-slider-lightbox.php:3311
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3311
+msgid ""
+"Automatic slideshow progression with customizable timing and pause-on-hover."
+msgstr ""
+"Défilement automatique des diapositives avec temporisation personnalisable "
+"et pause au survol."
+
+#: class-ml-slider-lightbox.php:3321
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3321
+msgid "Enable Share"
+msgstr "Activer le partage"
+
+#: class-ml-slider-lightbox.php:3322
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3322
+msgid ""
+"Social media sharing buttons for Facebook, Twitter, Pinterest, and direct "
+"URL sharing."
+msgstr ""
+"Boutons partager sur les réseaux sociaux pour Facebook, Twitter, Pinterest "
+"et partage direct d’URL."
+
+#: class-ml-slider-lightbox.php:3332
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3332
+msgid "Enable Pager"
+msgstr "Activer la pagination"
+
+#: class-ml-slider-lightbox.php:3333
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3333
+msgid ""
+"Minimal pagination dots for clean navigation without thumbnail previews."
+msgstr ""
+"Points de pagination minimaux pour une navigation claire sans aperçu des "
+"vignettes."
+
+#: class-ml-slider-lightbox.php:3389
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3389
+msgid ""
+"Professional zoom and image interaction controls for enhanced user "
+"experience."
+msgstr ""
+"Commandes professionnelles de zoom et d’interaction avec l’image pour une "
+"expérience utilisateur/utilisatrice améliorée."
+
+#: class-ml-slider-lightbox.php:3399
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3399
+msgid "Social sharing and navigation enhancements to increase engagement."
+msgstr ""
+"Améliorations apportées au partage social et à la navigation afin "
+"d’accroître l’engagement."
+
+#: class-ml-slider-lightbox.php:3404
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:3404
+msgid ""
+"Advanced functionality including URL management and automation features."
+msgstr ""
+"Fonctionnalités avancées, y compris la gestion des URL et les "
+"fonctionnalités d’automatisation."
+
+#: class-ml-slider-lightbox.php:4996
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:4996
+msgid "Configure how the lightbox interacts with WordPress built-in features."
+msgstr ""
+"Configurer la manière dont la visionneuse interagit avec les fonctionnalités "
+"natives de WordPress."
+
+#: class-ml-slider-lightbox.php:5011
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5011
+msgid "Override WordPress \"Enlarge on Click\" setting"
+msgstr "Surcharger le réglage WordPress « Agrandir en cliquant »"
+
+#: class-ml-slider-lightbox.php:5012
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5012
+msgid ""
+"When enabled, disables WordPress built-in lightbox and uses our lightbox for "
+"images set to \"Enlarge on Click\". When disabled, respects WordPress "
+"setting and skips images set to \"Enlarge on Click\"."
+msgstr ""
+"Lorsqu’il est activé, il désactive la visionneuse native de WordPress et "
+"utilise notre visionneuse pour les images définies sur « Agrandir au clic ». "
+"Lorsqu’elle est désactivée, elle respecte le réglage WordPress et ignore les "
+"images définies sur « Agrandir au clic »."
+
+#: class-ml-slider-lightbox.php:5028
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5028
+msgid "Override \"Link to Image File\" setting"
+msgstr "Surcharger le réglage « Lien vers le fichier image »"
+
+#: class-ml-slider-lightbox.php:5029
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5029
+msgid ""
+"When enabled, uses our lightbox for images linked to their full-size image "
+"file (commonly set via \"Link to Image File\" in the block editor). When "
+"disabled, respects the original link behavior."
+msgstr ""
+"Lorsqu’il est activé, il utilise notre visionneuse pour les images liées à "
+"leur fichier image en taille réelle (généralement défini via « Lien vers le "
+"fichier image » dans l’éditeur de blocs). Lorsqu’il est déactivé, respecte "
+"le comportement du lien d’origine."
+
+#: class-ml-slider-lightbox.php:5037
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5037
+msgid "How to use: WordPress \"Enlarge on Click\""
+msgstr "Mode d’emploi : WordPress « Agrandir en cliquant »"
+
+#: class-ml-slider-lightbox.php:5039
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5039
+msgid ""
+"WordPress has a built-in \"Enlarge on Click\" feature for images. Here's how "
+"to enable it:"
+msgstr ""
+"WordPress dispose d’une fonctionnalité native « Agrandir au clic » pour les "
+"images. Voici comment l’activer :"
+
+#: class-ml-slider-lightbox.php:5041 class-ml-slider-lightbox.php:5054
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5041
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5054
+msgid "Select an image in the block editor"
+msgstr "Sélectionner une image dans l’éditeur de blocs"
+
+#: class-ml-slider-lightbox.php:5042
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5042
+msgid "In the block settings sidebar, look for \"Link settings\""
+msgstr ""
+"Dans la colonne latérale des réglages du bloc, rechercher les « réglages de "
+"lien »"
+
+#: class-ml-slider-lightbox.php:5043
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5043
+msgid "Toggle on \"Enlarge on click\""
+msgstr "Basculer sur « Agrandir au clic »"
+
+#: class-ml-slider-lightbox.php:5050
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5050
+msgid "How to use: \"Link to Image File\""
+msgstr "Mode d’emploi : « Lien vers le fichier image »"
+
+#: class-ml-slider-lightbox.php:5052
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5052
+msgid "You can link images directly to their full-size media file. Here's how:"
+msgstr ""
+"Vous pouvez lier des images directement à leur fichier média en taille "
+"réelle. Voici comment procéder :"
+
+#: class-ml-slider-lightbox.php:5055
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5055
+msgid "In the block settings sidebar, find \"Link\" settings"
+msgstr ""
+"Dans la colonne latérale des réglages du bloc, chercher les réglages "
+"« Lien »."
+
+#: class-ml-slider-lightbox.php:5056
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5056
+msgid "Choose \"Link to: Media File\""
+msgstr "Choisir « Lien à : fichier média »"
+
+#: class-ml-slider-lightbox.php:5063
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5063
+msgid "How to use: CSS Class Method (Advanced)"
+msgstr "Mode d’emploi : Méthode CSS Class (Avancé)"
+
+#: class-ml-slider-lightbox.php:5065
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5065
+msgid ""
+"For developers: Add the <code>ml-lightbox-enabled</code> class to enable "
+"lightbox on any element containing images."
+msgstr ""
+"Pour les développeurs/développeuse : ajouter la classe <code>ml-lightbox-"
+"enabled</code> pour activer la visionneuse sur tout élément contenant des "
+"images."
+
+#: class-ml-slider-lightbox.php:5066
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5066
+msgid "Method 1: Block Editor Additional CSS Classes"
+msgstr "Méthode 1 : Classes CSS supplémentaires dans l’éditeur de blocs"
+
+#: class-ml-slider-lightbox.php:5068
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5068
+msgid "Select an image or gallery block"
+msgstr "Sélectionner une image ou un bloc de galerie."
+
+#: class-ml-slider-lightbox.php:5069
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5069
+msgid "In the block settings sidebar, scroll to \"Advanced\""
+msgstr ""
+"Dans la colonne latérale des réglages du bloc, défiler jusqu’à « Avancé »"
+
+#: class-ml-slider-lightbox.php:5070
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5070
+msgid "Add <code>ml-lightbox-enabled</code> to \"Additional CSS class(es)\""
+msgstr ""
+"Ajouter <code>ml-lightbox-enabled</code> à « Classe(s) CSS "
+"supplémentaire(s) »."
+
+#: class-ml-slider-lightbox.php:5072
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5072
+msgid "Method 2: HTML/Code"
+msgstr "Méthode 2 : HTML/Code"
+
+#: class-ml-slider-lightbox.php:5073
+#: ml-slider-lightbox/class-ml-slider-lightbox.php:5073
+msgid "For custom HTML or theme developers, add the class directly:"
+msgstr ""
+"Pour les développeurs/développeuses HTML ou de thèmes personnalisés, ajouter "
+"directement la classe :"

@@ -1,0 +1,636 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: EduTech version 1.0\n"
+"POT-Creation-Date: 2021-04-02 19:14+0500\n"
+"PO-Revision-Date: 2021-04-02 19:14+0500\n"
+"Last-Translator: Muhibbur <muhibbur@gmail.com>\n"
+"Language-Team: TheMazine <foqrul.munna@gmail.com>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.6.11\n"
+"X-Poedit-Basepath: .\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: esc_html__;esc_html_e;_n;_x\n"
+"X-Poedit-SearchPath-0: ..\n"
+
+#: ../404.php:10
+msgid "404"
+msgstr ""
+
+#: ../404.php:24
+msgid "4"
+msgstr ""
+
+#: ../404.php:25
+msgid "ERROR!"
+msgstr ""
+
+#: ../404.php:26
+msgid "Sorry, we could not find the content you were looking for"
+msgstr ""
+
+#: ../404.php:28
+msgid "Go Back Home"
+msgstr ""
+
+#: ../comments.php:38
+msgid "Comment navigation"
+msgstr ""
+
+#: ../comments.php:39
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: ../comments.php:40
+msgid "Newer Comments &rarr;"
+msgstr ""
+
+#: ../comments.php:44
+msgid "Comments are closed."
+msgstr ""
+
+#: ../footer.php:12
+msgid "Subcribe"
+msgstr ""
+
+#: ../functions.php:35
+msgid "Main Menu"
+msgstr ""
+
+#: ../functions.php:50
+msgid "strong yellow"
+msgstr ""
+
+#: ../functions.php:55
+msgid "strong white"
+msgstr ""
+
+#: ../functions.php:60
+msgid "light black"
+msgstr ""
+
+#: ../functions.php:65
+msgid "very light gray"
+msgstr ""
+
+#: ../functions.php:70
+msgid "very dark black"
+msgstr ""
+
+#: ../functions.php:78
+msgid "Small"
+msgstr ""
+
+#: ../functions.php:83
+msgid "Normal"
+msgstr ""
+
+#: ../functions.php:88
+msgid "Large"
+msgstr ""
+
+#: ../functions.php:93
+msgid "Huge"
+msgstr ""
+
+#: ../functions.php:108
+msgid "Default Sidebar"
+msgstr ""
+
+#: ../functions.php:110 ../functions.php:129
+msgid "Widgets in this area will be shown on the right-hand side."
+msgstr ""
+
+#: ../functions.php:117
+msgid "Footer Sidebar"
+msgstr ""
+
+#: ../functions.php:119
+msgid "Widgets in this area will be shown in Footer Area."
+msgstr ""
+
+#: ../functions.php:127
+msgid "Blog Listing"
+msgstr ""
+
+#: ../functions.php:220 ../functions.php:226
+msgid "on"
+msgstr ""
+
+#: ../header.php:92
+msgid "Toggle navigation"
+msgstr ""
+
+#: ../includes/library/functions.php:25 ../includes/library/widgets.php:70
+#: ../includes/library/widgets.php:186 ../includes/library/widgets.php:479
+msgid "All Categories"
+msgstr ""
+
+#: ../includes/library/functions.php:49
+msgid "No Sidebar"
+msgstr ""
+
+#: ../includes/library/functions.php:116
+msgid "Home"
+msgstr ""
+
+#: ../includes/library/functions.php:164 ../includes/library/functions.php:165
+#: ../includes/library/functions.php:166 ../includes/library/functions.php:167
+msgid "Archive for "
+msgstr ""
+
+#: ../includes/library/functions.php:168
+msgid "Search Results for "
+msgstr ""
+
+#: ../includes/library/functions.php:169
+msgid "404 - Not Found"
+msgstr ""
+
+#: ../includes/library/functions.php:187
+msgid "Search results for &ldquo;"
+msgstr ""
+
+#: ../includes/library/functions.php:214
+msgid "You must agreed the policy"
+msgstr ""
+
+#: ../includes/library/functions.php:224
+msgid "Registration Successful - An email is sent"
+msgstr ""
+
+#: ../includes/library/functions.php:228
+msgid "Username or email already exists.  Password inherited."
+msgstr ""
+
+#: ../includes/library/functions.php:251
+msgid "Reply"
+msgstr ""
+
+#: ../includes/library/functions.php:284
+#, php-format
+msgid "Required fields are marked %s"
+msgstr ""
+
+#: ../includes/library/functions.php:299
+msgid "Your email address will not be published."
+msgstr ""
+
+#: ../includes/library/functions.php:304
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: ../includes/library/functions.php:305
+msgid "Cancel reply"
+msgstr ""
+
+#: ../includes/library/functions.php:306
+msgid "Post Comment"
+msgstr ""
+
+#: ../includes/library/functions.php:330
+msgid "Leave a comment"
+msgstr ""
+
+#: ../includes/library/functions.php:619
+msgid "Loading..."
+msgstr ""
+
+#: ../includes/library/widgets.php:10
+msgid "EduTech Recent Posts"
+msgstr ""
+
+#: ../includes/library/widgets.php:10 ../includes/library/widgets.php:408
+msgid "Show the recent posts"
+msgstr ""
+
+#: ../includes/library/widgets.php:55 ../includes/library/widgets.php:464
+msgid "LATEST POST"
+msgstr ""
+
+#: ../includes/library/widgets.php:60 ../includes/library/widgets.php:176
+#: ../includes/library/widgets.php:469
+msgid "Title: "
+msgstr ""
+
+#: ../includes/library/widgets.php:64 ../includes/library/widgets.php:180
+#: ../includes/library/widgets.php:473
+msgid "No. of Posts:"
+msgstr ""
+
+#: ../includes/library/widgets.php:69 ../includes/library/widgets.php:185
+#: ../includes/library/widgets.php:478
+msgid "Category"
+msgstr ""
+
+#: ../includes/library/widgets.php:112
+msgid "EduTech Talented Teachers"
+msgstr ""
+
+#: ../includes/library/widgets.php:112
+msgid "Show the Talented Teachers"
+msgstr ""
+
+#: ../includes/library/widgets.php:171
+msgid "Talent teacher"
+msgstr ""
+
+#: ../includes/library/widgets.php:220
+msgid "View Profile"
+msgstr ""
+
+#: ../includes/library/widgets.php:236
+msgid "EduTech About Us"
+msgstr ""
+
+#: ../includes/library/widgets.php:236
+msgid "Show the information about company"
+msgstr ""
+
+#: ../includes/library/widgets.php:250
+msgid "About us"
+msgstr ""
+
+#: ../includes/library/widgets.php:251
+msgid "Team Member"
+msgstr ""
+
+#: ../includes/library/widgets.php:291 ../includes/library/widgets.php:380
+msgid "Title:"
+msgstr ""
+
+#: ../includes/library/widgets.php:295
+msgid "Content:"
+msgstr ""
+
+#: ../includes/library/widgets.php:299
+msgid "About Page Link:"
+msgstr ""
+
+#: ../includes/library/widgets.php:303
+msgid "Team Page Link:"
+msgstr ""
+
+#: ../includes/library/widgets.php:307
+msgid "Show Social Icons:"
+msgstr ""
+
+#: ../includes/library/widgets.php:325
+msgid "EduTech Contact Information"
+msgstr ""
+
+#: ../includes/library/widgets.php:325
+msgid "Show the information about Agents"
+msgstr ""
+
+#: ../includes/library/widgets.php:384
+msgid "Email:"
+msgstr ""
+
+#: ../includes/library/widgets.php:388
+#: ../tribe-events/modules/meta/venue.php:40
+msgid "Phone:"
+msgstr ""
+
+#: ../includes/library/widgets.php:392
+msgid "Address:"
+msgstr ""
+
+#: ../includes/library/widgets.php:408
+msgid "EduTech Footer Recent Posts"
+msgstr ""
+
+#: ../includes/loader.php:147 ../includes/loader.php:148
+msgid "Theme Options"
+msgstr ""
+
+#: ../includes/modules/shortcodes/book_library.php:11
+#: ../includes/modules/shortcodes/book_library.php:21
+#: ../includes/modules/shortcodes/book_library_slider.php:11
+#: ../includes/modules/shortcodes/book_library_slider.php:47
+msgid "Rede more"
+msgstr ""
+
+#: ../includes/modules/shortcodes/call_to_action.php:10
+msgid "Contact us"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:66
+msgid "INSTRUCTOR"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:103
+msgid "Lectures"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:108
+msgid "Duration"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:113
+msgid "Skill level"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:118
+msgid "Language"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:123
+msgid "Students"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:128
+msgid "Certificate"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:139
+msgid "CURRICULUM"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:142
+msgid "SECTION 1: INTRODUCTION TO HANDSTANDS"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:170
+msgid "Your browser does not support HTML5 video."
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:179
+msgid "Download pdf"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:180
+msgid "Download doc"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:196
+#: ../tribe-events/single-event.php:109
+msgid "Share"
+msgstr ""
+
+#: ../includes/modules/shortcodes/courses_detail.php:203
+msgid "Take this course NOW"
+msgstr ""
+
+#: ../includes/modules/shortcodes/teacher_detail.php:26
+msgid "Extra Cariculam"
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:608
+msgid "Update Required"
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:912
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:2618
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:3665
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:1019
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:1019
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:1022
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:1022
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#. translators: 1: install status, 2: update status
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:2427
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:2477
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:2481
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:2485
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:2567
+msgid "unknown"
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:2618
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:2769
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:2993
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:3019
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:3037
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#. translators: 1: plugin name.
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:3594
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:3602
+msgid "Show Details"
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:3594
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:3602
+msgid "Hide Details"
+msgstr ""
+
+#. translators: 1: plugin name.
+#: ../includes/thirdparty/tgm-plugin-activation/class-tgm-plugin-activation.php:3602
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/plugins.php:63
+msgid "Theme Support (Required)"
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/plugins.php:74
+msgid "Revolution Slider"
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/plugins.php:85
+msgid "WPBakery Visual Composer"
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/plugins.php:96
+msgid "Contact Form 7"
+msgstr ""
+
+#: ../includes/thirdparty/tgm-plugin-activation/plugins.php:101
+msgid "The Events Calendar"
+msgstr ""
+
+#: ../includes/vc_map.php:6
+msgid "bbPress Forums"
+msgstr ""
+
+#: ../includes/vc_map.php:9
+msgid "Jollyall"
+msgstr ""
+
+#: ../includes/vc_map.php:16
+msgid "Forum"
+msgstr ""
+
+#: ../includes/vc_map.php:175
+msgid "Container"
+msgstr ""
+
+#: ../includes/vc_map.php:178
+msgid "Choose whether you want to add a container before row or not."
+msgstr ""
+
+#: ../index.php:37
+msgid "EduTech"
+msgstr ""
+
+#: ../page.php:54 ../single.php:82
+msgid "Pages: "
+msgstr ""
+
+#: ../search.php:84
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: ../search.php:90
+msgid "Back to home"
+msgstr ""
+
+#: ../searchform4.php:41 ../searchform5.php:41 ../searchform6.php:41
+#: ../searchform7.php:41
+msgid "search"
+msgstr ""
+
+#: ../sidebar.php:15
+msgid "by : "
+msgstr ""
+
+#: ../sidebar.php:17
+msgid "in : "
+msgstr ""
+
+#: ../sidebar.php:19
+msgid " 123 Likes "
+msgstr ""
+
+#: ../sidebar.php:21
+msgid " Print "
+msgstr ""
+
+#: ../sidebar.php:35
+msgid "Read More"
+msgstr ""
+
+#: ../single-bunch_gallery.php:60
+msgid "About Work"
+msgstr ""
+
+#: ../single-bunch_gallery.php:64
+msgid "Date"
+msgstr ""
+
+#: ../single-bunch_gallery.php:68
+msgid "Client"
+msgstr ""
+
+#: ../single-bunch_gallery.php:72
+msgid "Categories"
+msgstr ""
+
+#: ../single-bunch_gallery.php:85
+msgid "RELATED WORK"
+msgstr ""
+
+#: ../tribe-events/modules/meta/details.php:48
+msgid "Time:"
+msgstr ""
+
+#: ../tribe-events/modules/meta/details.php:55
+msgid "Event Details"
+msgstr ""
+
+#: ../tribe-events/modules/meta/details.php:65
+#: ../tribe-events/modules/meta/details.php:87
+msgid "Start:"
+msgstr ""
+
+#: ../tribe-events/modules/meta/details.php:69
+#: ../tribe-events/modules/meta/details.php:91
+msgid "End:"
+msgstr ""
+
+#: ../tribe-events/modules/meta/details.php:78
+#: ../tribe-events/modules/meta/details.php:100
+msgid "Date:"
+msgstr ""
+
+#: ../tribe-events/modules/meta/details.php:116
+msgid "Cost:"
+msgstr ""
+
+#: ../tribe-events/modules/meta/details.php:136
+#, php-format
+msgid "%s Tags:"
+msgstr ""
+
+#: ../tribe-events/modules/meta/details.php:142
+#: ../tribe-events/modules/meta/venue.php:45
+msgid "Website:"
+msgstr ""
+
+#: ../tribe-events/modules/meta/organizer.php:33
+msgid "Name: "
+msgstr ""
+
+#: ../tribe-events/modules/meta/organizer.php:43
+msgid "Phone: "
+msgstr ""
+
+#: ../tribe-events/modules/meta/organizer.php:54
+msgid "Email: "
+msgstr ""
+
+#: ../tribe-events/modules/meta/organizer.php:65
+msgid "Website: "
+msgstr ""
+
+#: ../tribe-events/single-event.php:124
+#, php-format
+msgid "%s Navigation"
+msgstr ""

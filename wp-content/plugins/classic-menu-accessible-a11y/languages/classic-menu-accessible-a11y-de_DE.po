@@ -1,0 +1,97 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: classic-menu-accessible-a11y\n"
+"Language: de_DE\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Angle"
+msgstr "Winkel"
+
+msgid "Background"
+msgstr "Hintergrund"
+
+msgid "Background (hover/focus)"
+msgstr "Hintergrund (Hover/Focus)"
+
+msgid "Chevron"
+msgstr "Chevron"
+
+msgid "Choose a simple icon, a legible font, and configure mobile hamburger colors."
+msgstr "Wählen Sie ein schlichtes Symbol, eine gut lesbare Schrift und konfigurieren Sie die Farben des mobilen Hamburgermenüs."
+
+msgid "Classic Menu Accessible (A11y) menu"
+msgstr "Classic Menu Accessible (A11y) – Menü"
+
+msgid "Common, legible fonts with no external loading."
+msgstr "Gängige, gut lesbare Schriften ohne externes Laden."
+
+msgid "Configure colors (Normal / Hover), icon, typography and mobile. Live AA contrast checks on the right."
+msgstr "Farben (Normal/Hover), Symbol, Typografie und Mobil konfigurieren. AA‑Kontrastprüfung live rechts."
+
+msgid "Contrast indicators (preview)"
+msgstr "Kontrastanzeigen (Vorschau)"
+
+msgid "Hover/Focus"
+msgstr "Hover/Focus"
+
+msgid "Icon, Typography & Mobile"
+msgstr "Symbol, Typografie & Mobil"
+
+msgid "Menu %s"
+msgstr "Menü %s"
+
+msgid "Menu typography"
+msgstr "Menütypografie"
+
+msgid "Minimum 16px for readability (WCAG/RGAA)."
+msgstr "Mindestens 16 px für Lesbarkeit (WCAG/RGAA)."
+
+msgid "Mobile hamburger background"
+msgstr "Hintergrund des mobilen Hamburgers"
+
+msgid "Mobile hamburger icon color"
+msgstr "Symbolfarbe des mobilen Hamburgers"
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Plus"
+msgstr "Plus"
+
+msgid "Set colors for submenu panels and links."
+msgstr "Farben für Untermenü‑Paneele und Links festlegen."
+
+msgid "Set colors for the top-level items. Use sufficient contrast."
+msgstr "Farben für die Hauptelemente festlegen. Ausreichenden Kontrast verwenden."
+
+msgid "Show submenu of “%s”"
+msgstr "Untermenü von „%s“ anzeigen"
+
+msgid "Simple, legible, decorative icons (aria-hidden)."
+msgstr "Einfache, gut lesbare, dekorative Symbole (aria-hidden)."
+
+msgid "Skip to main content"
+msgstr "Zum Hauptinhalt springen"
+
+msgid "Submenu"
+msgstr "Untermenü"
+
+msgid "Submenu icon"
+msgstr "Untermenü‑Symbol"
+
+msgid "System UI (recommended)"
+msgstr "System‑UI (empfohlen)"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Text (hover/focus)"
+msgstr "Text (Hover/Focus)"
+
+msgid "Text size (px)"
+msgstr "Textgröße (px)"
+

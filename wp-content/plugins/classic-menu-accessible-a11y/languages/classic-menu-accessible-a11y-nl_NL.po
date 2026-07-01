@@ -1,0 +1,97 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: classic-menu-accessible-a11y\n"
+"Language: nl_NL\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Angle"
+msgstr "Hoek"
+
+msgid "Background"
+msgstr "Achtergrond"
+
+msgid "Background (hover/focus)"
+msgstr "Achtergrond (hover/focus)"
+
+msgid "Chevron"
+msgstr "Chevron"
+
+msgid "Choose a simple icon, a legible font, and configure mobile hamburger colors."
+msgstr "Kies een eenvoudig pictogram, een goed leesbaar lettertype en stel de kleuren van het mobiele hamburgermenu in."
+
+msgid "Classic Menu Accessible (A11y) menu"
+msgstr "Classic Menu Accessible (A11y)‑menu"
+
+msgid "Common, legible fonts with no external loading."
+msgstr "Gangbare, goed leesbare lettertypen zonder externe laadbronnen."
+
+msgid "Configure colors (Normal / Hover), icon, typography and mobile. Live AA contrast checks on the right."
+msgstr "Stel kleuren (Normaal/Hover), pictogram, typografie en mobiel in. AA‑contrastcontrole live rechts."
+
+msgid "Contrast indicators (preview)"
+msgstr "Contrastindicatoren (voorbeeld)"
+
+msgid "Hover/Focus"
+msgstr "Hover/Focus"
+
+msgid "Icon, Typography & Mobile"
+msgstr "Pictogram, typografie & mobiel"
+
+msgid "Menu %s"
+msgstr "Menu %s"
+
+msgid "Menu typography"
+msgstr "Menu‑typografie"
+
+msgid "Minimum 16px for readability (WCAG/RGAA)."
+msgstr "Minimaal 16 px voor leesbaarheid (WCAG/RGAA)."
+
+msgid "Mobile hamburger background"
+msgstr "Achtergrond van mobiele hamburger"
+
+msgid "Mobile hamburger icon color"
+msgstr "Kleur van pictogram mobiele hamburger"
+
+msgid "Navigation"
+msgstr "Navigatie"
+
+msgid "Normal"
+msgstr "Normaal"
+
+msgid "Plus"
+msgstr "Plus"
+
+msgid "Set colors for submenu panels and links."
+msgstr "Stel kleuren in voor submenupanelen en links."
+
+msgid "Set colors for the top-level items. Use sufficient contrast."
+msgstr "Stel kleuren in voor de hoofdniveau‑items. Gebruik voldoende contrast."
+
+msgid "Show submenu of “%s”"
+msgstr "Submenu van “%s” weergeven"
+
+msgid "Simple, legible, decorative icons (aria-hidden)."
+msgstr "Eenvoudige, goed leesbare, decoratieve pictogrammen (aria-hidden)."
+
+msgid "Skip to main content"
+msgstr "Ga naar hoofdinhoud"
+
+msgid "Submenu"
+msgstr "Submenu"
+
+msgid "Submenu icon"
+msgstr "Submenu‑pictogram"
+
+msgid "System UI (recommended)"
+msgstr "Systeem‑UI (aanbevolen)"
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Text (hover/focus)"
+msgstr "Tekst (hover/focus)"
+
+msgid "Text size (px)"
+msgstr "Tekstgrootte (px)"
+

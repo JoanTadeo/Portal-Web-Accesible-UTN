@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: classic-menu-accessible-a11y\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+
+msgid "Angle"
+msgstr "Angle"
+
+msgid "Background"
+msgstr "Arrière-plan"
+
+msgid "Background (hover/focus)"
+msgstr "Arrière-plan (survol/focus)"
+
+msgid "Chevron"
+msgstr "Chevron"
+
+msgid "Choose a simple icon, a legible font, and configure mobile hamburger colors."
+msgstr "Choisissez une icône simple, une police lisible et configurez les couleurs du menu hamburger mobile."
+
+msgid "Classic Menu Accessible (A11y) menu"
+msgstr "Menu Classic Menu Accessible (A11y)"
+
+msgid "Common, legible fonts with no external loading."
+msgstr "Polices courantes et lisibles sans chargement externe."
+
+msgid "Configure colors (Normal / Hover), icon, typography and mobile. Live AA contrast checks on the right."
+msgstr "Configurez les couleurs (Normal / Survol), l’icône, la typographie et le mobile. Vérification de contraste AA en direct à droite."
+
+msgid "Contrast indicators (preview)"
+msgstr "Indicateurs de contraste (aperçu)"
+
+msgid "Hover/Focus"
+msgstr "Survol/Focus"
+
+msgid "Icon, Typography & Mobile"
+msgstr "Icône, Typographie & Mobile"
+
+msgid "Menu %s"
+msgstr "Menu %s"
+
+msgid "Menu typography"
+msgstr "Typographie du menu"
+
+msgid "Minimum 16px for readability (WCAG/RGAA)."
+msgstr "Minimum 16 px pour la lisibilité (WCAG/RGAA)."
+
+msgid "Mobile hamburger background"
+msgstr "Arrière-plan du hamburger mobile"
+
+msgid "Mobile hamburger icon color"
+msgstr "Couleur de l’icône du hamburger mobile"
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Plus"
+msgstr "Plus"
+
+msgid "Set colors for submenu panels and links."
+msgstr "Définissez les couleurs des panneaux de sous-menu et des liens."
+
+msgid "Set colors for the top-level items. Use sufficient contrast."
+msgstr "Définissez les couleurs des éléments de premier niveau. Utilisez un contraste suffisant."
+
+msgid "Show submenu of “%s”"
+msgstr "Afficher le sous-menu de « %s »"
+
+msgid "Simple, legible, decorative icons (aria-hidden)."
+msgstr "Icônes décoratives simples et lisibles (aria-hidden)."
+
+msgid "Skip to main content"
+msgstr "Aller au contenu principal"
+
+msgid "Submenu"
+msgstr "Sous-menu"
+
+msgid "Submenu icon"
+msgstr "Icône de sous-menu"
+
+msgid "System UI (recommended)"
+msgstr "Système UI (recommandé)"
+
+msgid "Text"
+msgstr "Texte"
+
+msgid "Text (hover/focus)"
+msgstr "Texte (survol/focus)"
+
+msgid "Text size (px)"
+msgstr "Taille du texte (px)"
